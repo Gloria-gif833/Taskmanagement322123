@@ -1,0 +1,6 @@
+{
+  "name": "智能任务看板",
+  "description": "智能日程管理与步骤拆解平台，支持截止日期颜色警示、自动权重排序及步骤拆解功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
